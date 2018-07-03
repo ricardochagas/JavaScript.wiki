@@ -1,4 +1,3 @@
-Sumário JavaScript.<br><br>
 ## Sumário
 
 Lista com todo o conteúdo do treinamento:
